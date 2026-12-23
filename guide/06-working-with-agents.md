@@ -40,6 +40,9 @@ The agent commits the layer whenever the record changes, without asking. Commits
 are signed, linear and made directly to the default branch. If the workspace has
 a remote, the agent pushes every commit at once.
 
+The agent files every plan in its engagement, because the agent's own plan files
+stay on one machine. It commits the first draft and every change.
+
 A fresh workspace has no remote, so the agent commits only until you add one.
 [Chapter 3](03-getting-started.md) says how to choose a remote, and the choice
 is yours.
