@@ -87,7 +87,7 @@ cd myproject.workspace
 
 `aw init` clones the template at its latest stable release, checks that it has a
 deny-all `.gitignore` and a manifest, and runs `git init`. The manifest records
-which release the workspace came from. It makes no commit. The first commit is
+which release the workspace is on. It makes no commit. The first commit is
 yours, so that you see what the workspace tracks before anything is recorded.
 
 ## Add the members

@@ -5,7 +5,7 @@
 03-getting-started.md 1142
 04-the-record.md 1085
 05-the-contract.md 852
-06-working-with-agents.md 700
+06-working-with-agents.md 792
 07-going-further.md 785
 08-adding-layers.md 735
 09-design-notes.md 800
