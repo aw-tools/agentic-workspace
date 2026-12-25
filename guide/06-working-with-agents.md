@@ -91,11 +91,21 @@ nothing else.
 ## Taking template changes
 
 The template records every governed change to itself as a numbered entry in its
-own changelog. Your manifest records which entry your workspace last applied.
+own changelog. Your manifest records the release your workspace is on and the
+entry it last applied.
+
+About once a day, `aw sync` checks for newer template changes and a newer `aw`,
+and says when it finds either. `aw status` and `aw doctor` repeat what it found.
+The agent tells you about a newer `aw`.
 
 The template repository's `CONTRACT.md` holds the procedure that applies the
 newer entries, under "Replaying governed changes". No `aw` verb performs it, so
-you or your agent follow it by hand.
+you or your agent follow it by hand. The agent shows you each newer entry and
+applies none until you agree.
+
+To turn the update check off for the workspace, set `check = false` under
+`[updates]` in the manifest. To turn it off for yourself in every workspace on
+one machine, add `export AW_NO_UPDATE_CHECK=1` to your shell profile.
 
 [Chapter 7](07-going-further.md) describes the skill that runs a multi-agent
 engagement.
