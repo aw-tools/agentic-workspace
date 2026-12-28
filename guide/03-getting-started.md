@@ -38,7 +38,7 @@ the one that matches your machine:
 | x86-64 Linux with musl, such as Alpine | `aw-x86_64-unknown-linux-musl.tar.gz`  |
 | 64-bit Arm Linux                       | `aw-aarch64-unknown-linux-musl.tar.gz` |
 
-Download it together with the checksums file, check it and put the binary on
+Download it together with the checksums file, check it, and put the binary on
 your path. Set `target` to the middle part of your archive name:
 
 ```sh
@@ -197,12 +197,12 @@ repository's position against its remote and whether its working tree is clean.
 A session never asserts a repository's state from memory.
 
 `aw fast-forward` brings members that fell behind up to date. It fetches, then
-moves only the members safe to move and reports the rest.
+moves only the members safe to move, and reports the rest.
 `aw fast-forward --help` lists what makes a member safe to move.
 
 At the end of the session, the agent rewrites the state file to say where things
-stand, commits the layer and pushes it. The next session, on any machine, starts
-from that commit.
+stand, commits the layer, and pushes it. The next session, on any machine,
+starts from that commit.
 
 [Chapter 4](04-the-record.md) explains the record in full: what goes in each
 file and why.

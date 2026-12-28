@@ -157,4 +157,4 @@ reach the embedding server.
 With Ollama, `lore init` downloads a model first. `lore status` shows the number
 of pattern files indexed on its `Sources:` line. The
 [lore documentation](https://github.com/attila/lore#documentation) covers
-configuration, the plugin's hooks and how search ranks patterns.
+configuration, the plugin's hooks, and how search ranks patterns.

@@ -18,9 +18,9 @@ the template's lint are one implementation among possible others.
 ## What it covers
 
 The contract is short and numbered. Each normative statement is a clause with a
-number and one of the key words MUST, SHOULD or MAY. Clause numbers are stable
-within a revision, so the guide, the agent instructions and the suite cite them.
-Material without a number is explanation and binds nobody.
+number and one of the key words MUST, SHOULD, or MAY. Clause numbers are stable
+within a revision, so the guide, the agent instructions, and the suite cite
+them. Material without a number is explanation and binds nobody.
 
 The clauses cover:
 
@@ -98,10 +98,10 @@ the contract's clauses and those of each proposal the workspace opts into. It
 also enforces rules of its own that the contract leaves open. One is a layout
 rule: shared files sit at the top of `context/`, and each engagement's files sit
 in its own directory. The others are the state file's caps, the staleness
-warning and remits. These rules are this implementation's tuning, and a
+warning, and remits. These rules are this implementation's tuning, and a
 workspace that sets them differently still conforms.
 
-The caps, the staleness warning and remits run only when the registry has a
+The caps, the staleness warning, and remits run only when the registry has a
 `[state]` table. The template's registry has one. Remove the table to turn the
 three off.
 

@@ -62,11 +62,12 @@ repository holds one author's dotfiles for macOS, Linux, and remote coding
 environments. They are a worked example. Keep your own and borrow what fits. The
 part that matters for a workspace is the `nono` module.
 
-A profile is a file that lists what a sandboxed agent may read, write and reach.
-The module holds profiles for Claude Code, Codex, and Crush, each extending a
-shared base profile. The Claude Code and Codex profiles also extend a package
-that nono supplies, which you install first. The profiles are examples: review
-the grants before use, in particular filesystem writes and credential access.
+A profile is a file that lists what a sandboxed agent may read, write, and
+reach. The module holds profiles for Claude Code, Codex, and Crush, each
+extending a shared base profile. The Claude Code and Codex profiles also extend
+a package that nono supplies, which you install first. The profiles are
+examples: review the grants before use, in particular filesystem writes and
+credential access.
 
 ## Lore
 
@@ -84,7 +85,7 @@ Lore comes in three parts:
 - `lore`, the engine, a single Rust binary. It needs an embedding server, a
   program that turns text into numbers so that lore can find patterns by
   meaning. Lore uses Ollama by default. Any server that answers in the format of
-  OpenAI's embeddings API also works, such as a hosted service, LM Studio or
+  OpenAI's embeddings API also works, such as a hosted service, LM Studio, or
   `llama-server` from llama.cpp.
 - [`lore-patterns`](https://github.com/attila/lore-patterns), one author's
   corpus, a worked example of pattern files. Write your own.
