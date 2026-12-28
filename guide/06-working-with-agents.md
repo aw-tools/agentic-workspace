@@ -37,8 +37,8 @@ If you say you have worked elsewhere, it refreshes in full.
 ## The durability rule
 
 The agent commits the layer whenever the record changes, without asking. Commits
-are signed, linear and made directly to the default branch. If the workspace has
-a remote, the agent pushes every commit at once.
+are signed, linear, and made directly to the default branch. If the workspace
+has a remote, the agent pushes every commit at once.
 
 The agent files every plan in its engagement, because the agent's own plan files
 stay on one machine. It commits the first draft and every change.
@@ -59,12 +59,12 @@ a branch, open a draft pull request, mark it ready, or merge. The workspace
 reads the member's current model every time and keeps no copy.
 
 A member that declares nothing takes the conservative default. The agent
-commits, pushes a feature branch and opens a draft pull request, then stops.
+commits, pushes a feature branch, and opens a draft pull request, then stops.
 Marking the pull request ready and merging it are yours.
 
 Once you merge, the agent tidies the member without being asked. If the work ran
 in a separate copy of the member, the agent deletes that copy. Otherwise it
-checks out the default branch, fast-forwards it and deletes the merged local
+checks out the default branch, fast-forwards it, and deletes the merged local
 branch. A member left on a merged branch reads to the next session as live work.
 
 ## Gates

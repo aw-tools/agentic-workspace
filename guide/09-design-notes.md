@@ -8,13 +8,13 @@ case.
 
 A code repository exists for its code. Its commits, branches, and pull requests
 describe changes to that code, and its readers expect nothing else there. The
-thread of working on it, what was tried, why it was rejected and what comes
+thread of working on it, what was tried, why it was rejected, and what comes
 next, has no natural place in it. Work also spans repositories, and a thread
 that crosses two of them cannot live in either.
 
 So the record has a repository of its own, and the code repositories sit inside
 it as members. The workspace ignores their contents, so a clone of it is small
-and carries only the record. A member keeps its own remote, branches and rules,
+and carries only the record. A member keeps its own remote, branches, and rules,
 because the workspace holds only the record of the work.
 
 ## Why the state file is rewritten

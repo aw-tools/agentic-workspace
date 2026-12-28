@@ -29,7 +29,7 @@ The last column links to the chapter that introduces the term and explains it.
 | frontmatter          | The short header at the start of a file in the record, naming its kind and status.                                     | [4](04-the-record.md)               |
 | kind                 | What a file in the record is: a plan, a ledger, a handover. Declared in the frontmatter.                               | [4](04-the-record.md)               |
 | status               | Where a file is in its life. Declared in the frontmatter; legal values come from the class.                            | [4](04-the-record.md)               |
-| class                | A file's lifetime: standing, binding, episodic or ephemeral. Derived from the kind, so the file does not declare it.   | [4](04-the-record.md)               |
+| class                | A file's lifetime: standing, binding, episodic, or ephemeral. Derived from the kind, so the file does not declare it.  | [4](04-the-record.md)               |
 | handover             | The instructions that launch a worker on one unit of work. Ephemeral.                                                  | [4](04-the-record.md)               |
 | report               | The result a worker returns: what was done, what needs a decision, what is blocked. Ephemeral.                         | [4](04-the-record.md)               |
 | graduation           | The moment an ephemeral file's residue is recorded in a durable file and the file is deleted, in one commit.           | [4](04-the-record.md)               |
@@ -46,6 +46,6 @@ The last column links to the chapter that introduces the term and explains it.
 | worker               | A session that takes one unit of work, writes its member and its own report, and nothing else.                         | [6](06-working-with-agents.md)      |
 | orchestration kernel | The skill that runs orchestrator and workers across a multi-unit engagement.                                           | [7](07-going-further.md)            |
 | agent definition     | A Claude Code file that names an agent and sets its tools and hooks.                                                   | [7](07-going-further.md)            |
-| profile              | A file that lists what a sandboxed agent may read, write and reach.                                                    | [7](07-going-further.md)            |
+| profile              | A file that lists what a sandboxed agent may read, write, and reach.                                                   | [7](07-going-further.md)            |
 | pattern              | One Markdown file in a lore corpus, holding a convention or practice for an agent to apply.                            | [7](07-going-further.md)            |
 | embedding server     | A program that turns text into numbers so that lore can find patterns by meaning.                                      | [7](07-going-further.md)            |

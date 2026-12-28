@@ -17,17 +17,17 @@ The class decides the file's lifetime. There are four:
   never change. New content goes at the end of the file. Its states are `active`
   and `superseded`.
 - Episodic: governs one stretch of work and loses its authority when that work
-  ends. Its states are `open`, `closed` and `compacted`.
+  ends. Its states are `open`, `closed`, and `compacted`.
 - Ephemeral: serves a single exchange between sessions and is worth nothing
-  afterwards. Its states are `open`, `graduated` and `expired`, and in either
+  afterwards. Its states are `open`, `graduated`, and `expired`, and in either
   terminal state the file leaves the working tree.
 
 The template ships nine kinds:
 
 - `state` and `doctrine` are standing.
 - `decision` is binding.
-- `spec`, `plan` and `ledger` are episodic.
-- `handover`, `report` and `probe` are ephemeral.
+- `spec`, `plan`, and `ledger` are episodic.
+- `handover`, `report`, and `probe` are ephemeral.
 
 A workspace may add kinds, because the contract leaves their names open.
 
@@ -96,7 +96,7 @@ every file is named by its kind and a slug, such as `plan-milestone.md`.
 
 An engagement holds:
 
-- A plan: the units of work, their dependencies and their acceptance criteria.
+- A plan: the units of work, their dependencies, and their acceptance criteria.
 - A ledger: the log of what ran and what it showed, including the command and
   its output, pasted verbatim. "Tests pass" without output is not a record.
 - Handovers and reports: the instructions that launch a worker on one unit of

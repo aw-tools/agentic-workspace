@@ -13,7 +13,7 @@ layer arrives.
 The layer holds:
 
 - `workspace.toml`, the manifest. It names the workspace and lists each member:
-  its path inside the workspace, its clone URL and, if needed, its branch.
+  its path inside the workspace, its clone URL, and, if needed, its branch.
 - `AGENTS.md`, the instructions an agent reads first. `CLAUDE.md` is a link to
   it.
 - `bin/`, the scripts. `bin/bootstrap` calls `aw bootstrap`.

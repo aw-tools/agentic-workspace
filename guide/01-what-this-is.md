@@ -8,7 +8,7 @@ what was decided, and what comes next.
 
 Work with an AI coding agent happens in sessions. An agent such as Claude Code
 or Codex holds what it knows in a context. A session ends when that context
-fills, when the terminal closes or when you move to another machine.
+fills, when the terminal closes, or when you move to another machine.
 
 What the session knew dies with it. It knew the task and the reason for it. It
 knew which decisions were taken, which attempts were rejected, and what to do
@@ -19,7 +19,7 @@ code. Commit messages and pull requests capture fragments. Work often spans
 several repositories at once, so no single repository can hold the whole record.
 
 So the next session starts cold. Whether a human or an agent runs it, it
-rebuilds the record from memory, chat scrollback and guesswork.
+rebuilds the record from memory, chat scrollback, and guesswork.
 
 ## The answer
 
