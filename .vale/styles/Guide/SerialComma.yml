@@ -1,0 +1,9 @@
+# A list takes a comma before its last item. This rule sees only lists whose
+# middle item is one word.
+extends: existence
+message: "'%s' lacks the serial comma. Add one before the last item."
+level: error
+scope: raw
+nonword: true
+tokens:
+  - '[\w`''*)-]+,\s+[\w`''*./-]+\s+(?:and|or)\s+[\w`''*-]+'

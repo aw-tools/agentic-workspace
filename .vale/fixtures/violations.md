@@ -1,8 +1,8 @@
 # Violations
 
-This file seeds one breach of every rule in the Guide style. The self-test,
-`bin/test-lint-guide`, fails when any rule stays silent on it. It is not part of
-the guide and is never fixed.
+This file seeds one breach of every rule in the Guide style and in
+`.harper/rules.txt`. The self-test, `bin/test-lint-guide`, fails when any rule
+stays silent on it. It is not part of the guide and is never fixed.
 
 ## Banned categories
 
@@ -19,6 +19,10 @@ you keep a plan outside the repository?
 
 Don't run the the command approximately twice. The XKCD number is stable.
 Commence the run in accordance with the plan.
+
+## Lists and spelling
+
+The agent can read, write and reach. The recrod holds the plan.
 
 ## Shape
 

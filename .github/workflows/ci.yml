@@ -12,6 +12,8 @@ permissions:
 env:
   VALE_VERSION: 3.22.0
   VALE_SHA256: 52f5cd0314a1b7384cac6aa102a68193977312f6ba9c9f3ae001b5deec8e3a10
+  HARPER_VERSION: 3.4.0
+  HARPER_SHA256: 7e6770372e3cb8add29c7923c0c2b8bec95ccb43fcbb5eadf7684caa53c2b98b
   ACTIONLINT_VERSION: 1.7.12
   ACTIONLINT_SHA256: 8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8
   SHELLCHECK_VERSION: 0.12.0
@@ -52,8 +54,8 @@ jobs:
               echo "$1=false" >> "$GITHUB_OUTPUT"
             fi
           }
-          area guide '^(guide/|\.vale\.ini$|\.vale/|bin/lint-guide-budget$|\.github/workflows/ci\.yml$)'
-          area guide-lint-rules '^(\.vale\.ini$|\.vale/|bin/test-lint-guide$|\.github/workflows/ci\.yml$)'
+          area guide '^(guide/|\.vale\.ini$|\.vale/|\.harper/|bin/lint-guide-budget$|bin/lint-guide-harper$|\.github/workflows/ci\.yml$)'
+          area guide-lint-rules '^(\.vale\.ini$|\.vale/|\.harper/|bin/test-lint-guide$|bin/lint-guide-harper$|\.github/workflows/ci\.yml$)'
           area workflows '^\.github/workflows/'
           area scripts '^(bin/|\.github/workflows/ci\.yml$)'
           area spec '^(SPEC\.md$|bin/check-spec-revision$|\.github/workflows/ci\.yml$)'
@@ -91,6 +93,18 @@ jobs:
           filter_mode: nofilter
           fail_on_error: true
 
+      - name: Install Harper
+        if: success() || failure()
+        run: |
+          curl -fsSLo harper.tar.gz "https://github.com/Automattic/harper/releases/download/v${HARPER_VERSION}/harper-cli-x86_64-unknown-linux-gnu.tar.gz"
+          echo "${HARPER_SHA256}  harper.tar.gz" | sha256sum -c -
+          tar -xzf harper.tar.gz -C /usr/local/bin harper-cli
+          harper-cli --version
+
+      - name: Run Harper over the guide
+        if: success() || failure()
+        run: bin/lint-guide-harper
+
       - name: Check the word budget
         if: success() || failure()
         run: bin/lint-guide-budget
@@ -110,6 +124,13 @@ jobs:
           echo "${VALE_SHA256}  vale.tar.gz" | sha256sum -c -
           tar -xzf vale.tar.gz -C /usr/local/bin vale
           vale --version
+
+      - name: Install Harper
+        run: |
+          curl -fsSLo harper.tar.gz "https://github.com/Automattic/harper/releases/download/v${HARPER_VERSION}/harper-cli-x86_64-unknown-linux-gnu.tar.gz"
+          echo "${HARPER_SHA256}  harper.tar.gz" | sha256sum -c -
+          tar -xzf harper.tar.gz -C /usr/local/bin harper-cli
+          harper-cli --version
 
       - name: Test every rule against the fixture
         run: bin/test-lint-guide

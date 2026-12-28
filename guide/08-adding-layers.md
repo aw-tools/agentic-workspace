@@ -111,8 +111,8 @@ running, and a git repository of pattern files to index. If your agent runs in a
 sandbox, lore runs inside that sandbox, so the agent's profile must let lore
 reach the embedding server.
 
-1. Start an embedding server. To use Ollama, install and start it with Homebrew
-   or your package manager:
+1. Start an embedding server. To use Ollama, install it and start it with
+   Homebrew or your package manager:
 
    ```sh
    brew install ollama

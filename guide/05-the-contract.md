@@ -24,8 +24,8 @@ them. Material without a number is explanation and binds nobody.
 
 The clauses cover:
 
-- The two fields a file declares, `kind` and `status`, and the class derived
-  from the first through a registry (section 2).
+- The `kind` and `status` fields that a file declares, and the class derived
+  from `kind` through a registry (section 2).
 - The four classes, their state machines, and how a file may move through its
   states (section 3).
 - Disposition: what happens to a file at the end of its life (section 4). A
