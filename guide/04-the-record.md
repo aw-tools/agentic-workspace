@@ -123,7 +123,7 @@ git log --diff-filter=D --name-only
 ## The lint
 
 `aw lint` runs on every commit through the pre-commit hook. It reads the
-registry, then checks every staged markdown file that is not exempt:
+registry, then checks every staged Markdown file that is not exempt:
 
 - that the frontmatter is present;
 - that the kind is registered;

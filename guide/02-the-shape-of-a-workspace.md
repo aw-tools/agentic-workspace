@@ -53,7 +53,7 @@ in.
   any reports, plus two optional directories: `attachments/` for tracked source
   material and `tmp/` for untracked scratch.
 
-A short header in each markdown file of the record says what kind of file it is
+A short header in each Markdown file of the record says what kind of file it is
 and its current status. Files the lint exempts carry none. The registry says
 which statuses each kind may take. The lint refuses a commit that breaks those
 rules.

@@ -49,16 +49,16 @@ Crush have no such format.
 ## Sandbox profiles and dotfiles
 
 Run every agent in a sandbox. An agent runs commands with your permissions, so a
-sandbox limits what one wrong or misled command can read, change or send.
+sandbox limits what one wrong or misled command can read, change, or send.
 [nono](https://nono.sh) is one such sandbox. It runs a tool with explicit
-filesystem, environment and network grants.
+filesystem, environment, and network grants.
 
 Dotfiles are the configuration files in your home directory, such as your shell
 and git settings. You can keep yours in a git repository. GNU Stow, a tool that
 links a directory's files into another directory, then links them into place.
 
 The [`portable-dotfiles`](https://github.com/attila/portable-dotfiles)
-repository holds one author's dotfiles for macOS, Linux and remote coding
+repository holds one author's dotfiles for macOS, Linux, and remote coding
 environments. They are a worked example. Keep your own and borrow what fits. The
 part that matters for a workspace is the `nono` module.
 
