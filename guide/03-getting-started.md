@@ -134,11 +134,11 @@ only there. Add one if you want the record on more than one machine, or want a
 copy that survives the machine.
 
 Choose the host for the record. The code's host is not the default. The record
-holds more than the code shows, such as client names, people and alternatives
+holds more than the code shows, such as client names, people, and alternatives
 set aside. Pick a host you would trust with the whole record:
 
 - A workspace for personal or public work suits a hosted private repository.
-- A workspace that names clients, machines or people belongs on infrastructure
+- A workspace that names clients, machines, or people belongs on infrastructure
   you control.
 
 Decide before the first push. Switching later is one remote change, but the

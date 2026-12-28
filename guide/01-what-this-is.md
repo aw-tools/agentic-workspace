@@ -48,8 +48,8 @@ The `aw` command line tool manages the workspace:
   clean.
 - `aw fast-forward` brings the members that are safe to move up to date with
   their remotes.
-- `aw doctor` checks the tools, the workspace's files, the remotes and the skill
-  links. It also checks agent memory, the notes an agent keeps for itself
+- `aw doctor` checks the tools, the workspace's files, the remotes, and the
+  skill links. It also checks agent memory, the notes an agent keeps for itself
   between sessions, outside the record. It warns when the workspace's Claude
   Code settings leave that memory on.
 - `aw adopt` adds a checkout you already have to the manifest.
