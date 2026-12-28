@@ -1,0 +1,5 @@
+# The Harper rules bin/lint-guide-harper runs, one per line. Add a rule only after
+# a run over the guide shows it raises no false positives; most of Harper's
+# default rules misfire on this prose.
+OxfordComma
+SpellCheck

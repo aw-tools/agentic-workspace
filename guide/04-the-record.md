@@ -72,14 +72,14 @@ an entry. `artefacts.md` states the tests and the form an entry takes.
 
 ## Supersession marks
 
-A change to an earlier entry, wholly or in part, is a new entry. A supersession
-mark is a label on an entry that names the entries it relates to, and nothing
-else. The marks link the two entries.
+A full or partial change to an earlier entry is a new entry. A supersession mark
+is a label on an entry that names the entries it relates to, and nothing else.
+The marks link the two entries.
 
 If entry 41 changes entry 40, entry 41 carries `**Supersedes:** 40.`. Entry 40
 gains `**Superseded by:** 41.`. A reader who reaches 40 first then knows to read
-41 before relying on it. Anyone may add a mark to any entry, old or new, because
-a mark changes nothing the entry decided.
+41 before relying on it. Anyone may add a mark to any entry, however old,
+because a mark changes nothing the entry decided.
 
 A workspace must opt into the marks before it uses them. After the opt-in, the
 lint checks only that marks agree, so an unmarked contradiction passes. Whoever

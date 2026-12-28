@@ -1,0 +1,21 @@
+#!/bin/sh
+# Runs the Harper rules in .harper/rules.txt over the chapters, or over the files
+# given as arguments. Exits non-zero on any finding.
+set -eu
+root=$(cd "$(dirname "$0")/.." && pwd)
+
+if [ "$#" -eq 0 ]; then
+  set -- "$root"/guide/*.md
+fi
+
+# Harper reads an argument that names no file as prose, so a wrong path can pass.
+for path in "$@"; do
+  if [ ! -f "$path" ]; then
+    echo "harper: $path does not exist" >&2
+    exit 1
+  fi
+done
+
+rules=$(grep -v -e '^#' -e '^$' "$root/.harper/rules.txt" | paste -sd, -)
+harper-cli lint --quiet --format compact --dialect british \
+  --user-dict-path "$root/.harper/dictionary.txt" --only "$rules" "$@"

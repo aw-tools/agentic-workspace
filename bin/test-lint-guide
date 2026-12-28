@@ -1,6 +1,7 @@
 #!/bin/sh
-# Self-test for the guide lint. Every rule in the Guide style must fire on the
-# fixture, and Vale must exit non-zero on it.
+# Self-test for the guide lint. Every rule in the Guide style and in
+# .harper/rules.txt must fire on the fixture, and Vale and
+# bin/lint-guide-harper must each exit non-zero on it.
 set -u
 root=$(cd "$(dirname "$0")/.." && pwd)
 cd "$root" || exit 1
@@ -21,5 +22,20 @@ for rule in .vale/styles/Guide/*.yml; do
     status=1
   fi
 done
+
+if output=$(bin/lint-guide-harper .vale/fixtures/violations.md); then
+  echo "test: lint-guide-harper exited 0 on the fixture; it must fail" >&2
+  status=1
+fi
+
+while read -r name || [ -n "$name" ]; do
+  case "$name" in ''|'#'*) continue ;; esac
+  if printf '%s\n' "$output" | grep -q "::$name:"; then
+    echo "test: Harper $name fires"
+  else
+    echo "test: Harper $name is silent on the fixture" >&2
+    status=1
+  fi
+done < .harper/rules.txt
 
 exit $status
