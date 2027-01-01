@@ -6,8 +6,8 @@ the work, rewrite the record, commit.
 ## Orientation
 
 The agent reads `AGENTS.md` at the workspace root first. `CLAUDE.md` is a link
-to it, so Claude Code and Codex read the same file. `AGENTS.md` sends the agent
-to the state file and sets the rules below.
+to it, so all agents read the same file. `AGENTS.md` sends the agent to the
+state file and sets the rules below.
 
 Other sessions and other machines push to the same remotes. A stale read looks
 exactly like a current one, so the agent refreshes before it reads:
